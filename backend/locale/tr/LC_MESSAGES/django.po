@@ -1,0 +1,125 @@
+# Turkish translations for Pure CRM
+
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+
+# API Messages
+msgid "Invalid credentials"
+msgstr "Geçersiz kimlik bilgileri"
+
+msgid "User not found"
+msgstr "Kullanıcı bulunamadı"
+
+msgid "Email already exists"
+msgstr "E-posta zaten kayıtlı"
+
+msgid "Username already exists"
+msgstr "Kullanıcı adı zaten kayıtlı"
+
+msgid "Password is required"
+msgstr "Şifre gereklidir"
+
+msgid "Successfully registered"
+msgstr "Başarıyla kaydedildi"
+
+msgid "Successfully logged in"
+msgstr "Başarıyla giriş yapıldı"
+
+msgid "Successfully logged out"
+msgstr "Başarıyla çıkış yapıldı"
+
+# Models
+msgid "Customer"
+msgstr "Müşteri"
+
+msgid "Customers"
+msgstr "Müşteriler"
+
+msgid "Lead"
+msgstr "Potansiyel Müşteri"
+
+msgid "Leads"
+msgstr "Potansiyel Müşteriler"
+
+msgid "Interaction"
+msgstr "İnteraksiyon"
+
+msgid "Interactions"
+msgstr "İnteraksiyonlar"
+
+# Fields
+msgid "Name"
+msgstr "Ad"
+
+msgid "Email"
+msgstr "E-posta"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Company"
+msgstr "Şirket"
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "Notes"
+msgstr "Notlar"
+
+msgid "Source"
+msgstr "Kaynak"
+
+msgid "Created At"
+msgstr "Oluşturulma Tarihi"
+
+msgid "Updated At"
+msgstr "Güncellenme Tarihi"
+
+# Status Choices
+msgid "Active"
+msgstr "Aktif"
+
+msgid "Inactive"
+msgstr "Pasif"
+
+msgid "Prospect"
+msgstr "Potansiyel Müşteri"
+
+msgid "Qualified"
+msgstr "Nitelikli"
+
+msgid "New"
+msgstr "Yeni"
+
+msgid "Contacted"
+msgstr "İletişime Geçildi"
+
+msgid "Proposal"
+msgstr "Teklif"
+
+msgid "Negotiation"
+msgstr "Müzakere"
+
+msgid "Won"
+msgstr "Kazanıldı"
+
+msgid "Lost"
+msgstr "Kaybedildi"
+
+# Interaction Types
+msgid "Phone Call"
+msgstr "Telefon Görüşmesi"
+
+msgid "Email"
+msgstr "E-posta"
+
+msgid "Meeting"
+msgstr "Toplantı"
+
+msgid "Note"
+msgstr "Not"
+
+msgid "Task"
+msgstr "Görev"

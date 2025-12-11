@@ -1,0 +1,89 @@
+{
+  "common": {
+    "language": "Language",
+    "english": "English",
+    "turkish": "Türkçe",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "logout": "Logout"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "customers": "Customers",
+    "leads": "Leads",
+    "interactions": "Interactions",
+    "settings": "Settings"
+  },
+  "customers": {
+    "title": "Customers",
+    "addNew": "Add Customer",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "company": "Company",
+    "status": "Status",
+    "notes": "Notes",
+    "active": "Active",
+    "inactive": "Inactive",
+    "prospect": "Prospect"
+  },
+  "leads": {
+    "title": "Leads",
+    "addNew": "Add Lead",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "company": "Company",
+    "source": "Source",
+    "status": "Status",
+    "estimatedValue": "Estimated Value",
+    "description": "Description",
+    "new": "New",
+    "contacted": "Contacted",
+    "qualified": "Qualified",
+    "proposal": "Proposal",
+    "negotiation": "Negotiation",
+    "won": "Won",
+    "lost": "Lost"
+  },
+  "interactions": {
+    "title": "Interactions",
+    "addNew": "Add Interaction",
+    "type": "Type",
+    "subject": "Subject",
+    "notes": "Notes",
+    "scheduledAt": "Scheduled At",
+    "phoneCall": "Phone Call",
+    "email": "Email",
+    "meeting": "Meeting",
+    "note": "Note",
+    "task": "Task"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "username": "Username",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "overview": "Overview",
+    "totalCustomers": "Total Customers",
+    "totalLeads": "Total Leads",
+    "completedInteractions": "Completed Interactions",
+    "recentActivity": "Recent Activity"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "common": {
+    "language": "Dil",
+    "english": "English",
+    "turkish": "Türkçe",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "add": "Ekle",
+    "search": "Ara",
+    "loading": "Yükleniyor...",
+    "error": "Hata",
+    "success": "Başarılı",
+    "logout": "Çıkış Yap"
+  },
+  "nav": {
+    "dashboard": "Pano",
+    "customers": "Müşteriler",
+    "leads": "Potansiyel Müşteriler",
+    "interactions": "İnteraksiyonlar",
+    "settings": "Ayarlar"
+  },
+  "customers": {
+    "title": "Müşteriler",
+    "addNew": "Müşteri Ekle",
+    "name": "Ad",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "company": "Şirket",
+    "status": "Durum",
+    "notes": "Notlar",
+    "active": "Aktif",
+    "inactive": "Pasif",
+    "prospect": "Potansiyel Müşteri"
+  },
+  "leads": {
+    "title": "Potansiyel Müşteriler",
+    "addNew": "Potansiyel Müşteri Ekle",
+    "name": "Ad",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "company": "Şirket",
+    "source": "Kaynak",
+    "status": "Durum",
+    "estimatedValue": "Tahmini Değer",
+    "description": "Açıklama",
+    "new": "Yeni",
+    "contacted": "İletişime Geçildi",
+    "qualified": "Nitelikli",
+    "proposal": "Teklif",
+    "negotiation": "Müzakere",
+    "won": "Kazanıldı",
+    "lost": "Kaybedildi"
+  },
+  "interactions": {
+    "title": "İnteraksiyonlar",
+    "addNew": "İnteraksiyon Ekle",
+    "type": "Tür",
+    "subject": "Konu",
+    "notes": "Notlar",
+    "scheduledAt": "Planlanan Tarih",
+    "phoneCall": "Telefon Görüşmesi",
+    "email": "E-posta",
+    "meeting": "Toplantı",
+    "note": "Not",
+    "task": "Görev"
+  },
+  "auth": {
+    "login": "Giriş Yap",
+    "register": "Kayıt Ol",
+    "email": "E-posta",
+    "password": "Şifre",
+    "confirmPassword": "Şifreyi Onayla",
+    "username": "Kullanıcı Adı",
+    "rememberMe": "Beni Hatırla",
+    "forgotPassword": "Şifremi Unuttum?",
+    "noAccount": "Hesabınız yok mu?",
+    "hasAccount": "Zaten hesabınız var mı?"
+  },
+  "dashboard": {
+    "title": "Pano",
+    "overview": "Genel Bakış",
+    "totalCustomers": "Toplam Müşteri",
+    "totalLeads": "Toplam Potansiyel Müşteri",
+    "completedInteractions": "Tamamlanmış İnteraksiyonlar",
+    "recentActivity": "Son Aktiviteler"
+  }
+}
